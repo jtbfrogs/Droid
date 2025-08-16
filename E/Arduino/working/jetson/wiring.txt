@@ -1,0 +1,25 @@
+L298N    ←→    ESP32
+-------------------------
+IN1      →     GPIO 12
+IN2      →     GPIO 14
+IN3      →     GPIO 27
+IN4      →     GPIO 33
+ENA      →     GPIO 25
+ENB      →     GPIO 26
+GND      →     ESP32 GND + Battery −
+VCC (12V)←     Battery +
+5V OUT   →     (unused or jumper removed)
+
+HC-SR04  ←→    ESP32
+-------------------------
+VCC      →     5V (ESP32)
+GND      →     GND (shared)
+Trig     →     GPIO 3
+Echo     →     GPIO 21 (with resistor!)
+
+SCREEN
+
+CC	3.3V	Some work with 5V, but 3.3V is safest
+GND	GND	Must be same GND as ESP32
+SCL	GPIO 22	I2C Clock
+SDA	GPIO 21	I2C Data

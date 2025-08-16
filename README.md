@@ -1,0 +1,1 @@
+This project utilizes OpenCV and Ollama to run a fully localized Droid.

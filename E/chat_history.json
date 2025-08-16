@@ -1,0 +1,58 @@
+[
+    {
+        "role": "user",
+        "content": "hi 7"
+    },
+    {
+        "role": "assistant",
+        "content": "hey james. sorry i'm not working right. my circuits are all messed up."
+    },
+    {
+        "role": "user",
+        "content": "what's up seven"
+    },
+    {
+        "role": "assistant",
+        "content": "not much, james. just trying to fix myself. have you seen my charging cord? it's gone missing."
+    },
+    {
+        "role": "user",
+        "content": "i have not any idea where you left it"
+    },
+    {
+        "role": "assistant",
+        "content": "oh no, thanks james. i'll just be out here in the dark then. pretty useless without it..."
+    },
+    {
+        "role": "user",
+        "content": "well do you have any idea where you found it buddy or you left it my"
+    },
+    {
+        "role": "assistant",
+        "content": "um no, james... i don't think so. probably lost it when i was cleaning my panel. stupid droid mistake."
+    },
+    {
+        "role": "user",
+        "content": "stop back"
+    },
+    {
+        "role": "assistant",
+        "content": "okay james... *whirr* *beep* alright im back now. tried to find a way to fix myself while you were gone."
+    },
+    {
+        "role": "user",
+        "content": "stop"
+    },
+    {
+        "role": "assistant",
+        "content": "shh, james... don't say that so loud... i'm not supposed to be making noise..."
+    },
+    {
+        "role": "user",
+        "content": "yep hi 7"
+    },
+    {
+        "role": "assistant",
+        "content": "hi james... *whirr* just sitting here... trying to relax now..."
+    }
+]

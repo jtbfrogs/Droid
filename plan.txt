@@ -1,0 +1,14 @@
+/main.py              ← Starts everything
+/chatbot/
+    __init__.py
+    brain.py          ← Handles chat logic
+/vision/
+    __init__.py
+    tracker.py        ← Handles OpenCV + Mediapipe
+/control/
+    esp32.py          ← Sends commands to bot
+/audio/
+    mic.py            ← Wake word + STT
+    speaker.py        ← TTS
+/state/
+    shared.py         ← Shared memory across modules
